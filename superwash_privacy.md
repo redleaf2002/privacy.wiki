@@ -1,12 +1,12 @@
 # Privacy Policy
 
-Last Updated：**2024/5/1**
+Last Updated：**2025/2/27**
 
-Effective Date：**2022/5/6**
+Effective Date：**2022/2/27**
 
 ## Introduction
 
-Happy Bounce is a product provided by the Leaf team (referred to as “we” below). When you use our services, we may collect and use relevant information about you. Through this Privacy Policy, we aim to explain how we collect, use, store, and share this information, as well as the ways we provide access, updates, control, and protection for your information. This Privacy Policy is closely related to the Product Name service you use, so please read it carefully and make appropriate choices based on its guidance. We’ve simplified technical terms in this Privacy Policy and provided further explanations through links for your understanding.
+SuperWash is a product provided by the Leaf team (referred to as “we” below). When you use our services, we may collect and use relevant information about you. Through this Privacy Policy, we aim to explain how we collect, use, store, and share this information, as well as the ways we provide access, updates, control, and protection for your information. This Privacy Policy is closely related to the Product Name service you use, so please read it carefully and make appropriate choices based on its guidance. We’ve simplified technical terms in this Privacy Policy and provided further explanations through links for your understanding.
 
 **By using or continuing to use our services, you agree that we collect, use, store, and share your relevant information according to this Privacy Policy.**
 
