@@ -1,87 +1,88 @@
-# Privacy Policy
+# 隐私政策
 
-Last Updated：**2024/5/1**
+最后更新日期：**2024/5/1**
 
-Effective Date：**2022/5/6**
+生效日期：**2022/5/6**
 
-## Introduction
+## 引言
 
-Merge Watermelon is a product provided by the Leaf team (referred to as “we” below). When you use our services, we may collect and use relevant information about you. Through this Privacy Policy, we aim to explain how we collect, use, store, and share this information, as well as the ways we provide access, updates, control, and protection for your information. This Privacy Policy is closely related to the Product Name service you use, so please read it carefully and make appropriate choices based on its guidance. We’ve simplified technical terms in this Privacy Policy and provided further explanations through links for your understanding.
+Merge Watermelon 是由 Leaf 团队（以下简称“我们”）提供的产品。在您使用我们的服务时，我们可能会收集和使用与您相关的信息。通过本隐私政策，我们希望向您说明我们如何收集、使用、存储和共享这些信息，以及我们如何为您提供访问、更新、控制和保护信息的方式。本隐私政策与您所使用的产品名称服务密切相关，请您务必仔细阅读，并根据本隐私政策的指引作出适当选择。我们已尽量简化技术术语，并通过链接提供进一步解释，便于您理解。
 
-**By using or continuing to use our services, you agree that we collect, use, store, and share your relevant information according to this Privacy Policy.**
+当您使用或继续使用我们的服务，即表示您同意我们按照本隐私政策收集、使用、存储和共享您的相关信息。
 
-If you have any questions about this Privacy Policy or related matters, please contact us at 13716352122.
+如您对本隐私政策或相关事宜有任何疑问，请通过13716352122联系我们。
 
-## 1\. Information We Collect
+## 1\. 我们收集的信息
 
-When providing services, we or our third-party partners may collect, store, and use the following information related to you. If you don’t provide this information, you may not be able to register as our user or enjoy certain services, or achieve the intended effects of related services.
-*   **Location Information:**，Refers to information about your location when you enable device location services and use our location-based services. This includes:
-    Your geographical location information collected through GPS or WiFi when using our services on a location-enabled mobile device.
-    You can stop location information collection by disabling location services.
-*   **Log Information:**， Refers to information collected during your use of our services, including device information, browsing information, and click information. We store this information as log data to provide personalized user experiences and ensure service security. You can manage or reject cookies, identifiers, or related technologies through browser settings.
+在提供服务过程中，我们或我们的第三方合作伙伴可能会收集、存储和使用以下与您相关的信息。如您不提供相关信息，您可能无法注册成为我们的用户，或无法享受我们提供的某些服务，或在相关服务中无法达到预期效果：
 
-## 2\.Information Storage
+位置信息：指您在启用设备定位功能并使用我们的基于位置的服务时，我们收集的有关您位置的信息，包括：
 
-**2.1 Storage Methods and Duration**
+您在使用支持定位功能的移动设备访问我们服务时，通过 GPS 或 WiFi 所获取的地理位置信息。
 
-*   We securely store your information using methods such as local storage (e.g., data caching via the app), databases, and server logs.
-*   Generally, we only store your personal information for the necessary time to achieve service purposes or as required by laws and regulations.
+您可通过关闭定位功能，停止我们对您的位置信息的收集。
 
-**2.2Geographic Storage**
+日志信息：指您在使用我们服务过程中，系统可能通过 cookies、识别符等方式自动采集的技术信息，包括设备信息、浏览信息、点击信息等。我们将这些信息作为日志保存，以用于提供个性化用户体验及保障服务安全。您可以通过浏览器设置管理或拒绝相关 cookies、标识符或其他类似技术。
 
-*   We store user personal information collected in accordance with legal requirements.
-*  Currently, we do not transfer or store your personal information across borders. If such transfer or storage becomes necessary in the future, we will inform you of the purpose, recipient, security measures, and risks associated with information export, seeking your consent.
 
-**2.3 Notice Regarding Product or Service Termination**
+## 2\.信息存储
 
-*   If our product or service ceases operation, we will notify you through push notifications, announcements, etc. Within a reasonable period, we will delete your personal information or anonymize it, except where otherwise required by law.
-## 3\. Information Security
+**2.1 存储方式和期限
 
-We employ various security technologies and procedures to prevent information loss, improper use, unauthorized access, or disclosure. For example, in certain services, we use encryption technology (such as SSL) to protect the personal information you provide. However, please understand that despite our best efforts to enhance security measures, it is impossible to guarantee 100% information security due to technical limitations and potential malicious actions. You should be aware that the systems and communication networks you use to access our services may encounter issues beyond our control.
+我们通过本地存储（如通过 App 进行数据缓存）、数据库和服务器日志等方式对您的信息进行安全存储。
+一般而言，我们仅在实现服务目的所需的最短时间内保留您的个人信息，除非需要更长的保留期或受到法律法规的要求。
 
-## 4\. How We Use Information
+**2.2信息存储地域
 
-We may use the information collected during service provision for the following purposes:
+我们会依法收集和存储境内用户的个人信息。
+目前，我们不会将您的个人信息主动传输或存储至境外。如未来存在跨境传输情形，我们将会告知您相关信息（包括目的地、接收方、安全措施、可能的风险等），并征求您的同意。
 
-* Providing services to you.
-* Identity verification, customer service, security measures, fraud detection, archiving, and backup to ensure the security of the products and services we provide.
-* Assisting in designing new services and improving existing ones.
-* Understanding how you access and use our services to respond to personalized needs, such as language and location settings, personalized help services, and instructions for you and other users.
-* Offering more relevant advertisements to you instead of generic ones.
-* Evaluating the effectiveness of advertising and other promotional activities in our services and making improvements.
-* Software authentication or software upgrade management.
+**2.3 产品或服务终止时的通知**
 
-## 5\. Information Sharing
+*   当我们的产品或服务终止运营时，我们将通过推送通知、公告等形式向您告知，并在合理期限内删除您的个人信息或进行匿名化处理，法律法规另有规定的除外。
 
-Currently, we do not proactively share or transfer your personal information to third parties. If there are other situations where sharing or transferring your personal information is necessary, we will directly obtain your express consent or confirm with the third party that they have obtained your consent.
+## 3\. 信息安全
 
-For advertising purposes, evaluating and optimizing ad effectiveness, and similar objectives, we may share some of your data with third-party partners such as advertisers and their agents. We require them to strictly adhere to our data privacy protection measures and policies, including but not limited to data protection agreements, commitments, and relevant data processing policies. The goal is to avoid identifying individuals and safeguard privacy.
+我们采取多种安全技术和程序来防止信息丢失、不当使用、未经授权访问或泄露。例如，在某些服务中，我们会采用加密技术（如 SSL）来保护您提供的个人信息。但请您理解，由于技术限制及可能存在的各种恶意手段，即便我们已尽最大努力加强安全措施，也无法确保信息百分之百安全。请您注意，您接入我们服务所用的系统和通讯网络，可能因我们控制范围以外的因素而出现问题。
 
-We do not share information that can directly identify you (such as your name or email address) with partners unless you explicitly authorize it.
+## 4\. 我们如何使用信息
 
-Regarding public disclosure, we do not publicly disclose the collected personal information. If disclosure is necessary, we will inform you of the purpose, type of information, and any sensitive details involved, obtaining your express consent.
+我们可能将收集的信息用于以下用途：
 
-As our business continues to grow, we may engage in mergers, acquisitions, asset transfers, and other transactions. In such cases, we will inform you and ensure that your personal information remains protected according to legal requirements and standards no less than those outlined in this Privacy Policy.
+* 向您提供服务。
+* 用户身份验证、客户服务、安全防范、诈骗监测、归档和备份，保障我们所提供产品和服务的安全性。
+* 了解您如何接入和使用我们的服务，以满足个性化需求，如语言设置、位置设置、个性化帮助服务及为您和其他用户提供的指引。
+* 向您提供更加相关的广告内容，而非普遍投放。
+* 评估广告和其他促销活动的效果，并加以改进。
+* 进行软件认证或管理软件升级。
 
-Additionally, according to relevant laws, regulations, and national standards, there are situations where we may share, transfer, or publicly disclose personal information without prior authorization:
+## 5\. I信息共享
 
-* Directly related to national security or defense.
-* Directly related to public safety, public health, or significant public interests.
-* Directly related to criminal investigations, prosecutions, trials, or enforcement of judgments.
-* Necessary to protect the life, property, or other significant legitimate rights and interests of the data subject or other individuals when obtaining consent is difficult.
-* Voluntarily disclosed by the data subject to the public.
-* Collected from legally disclosed information, such as lawful news reports or government disclosures.
+目前我们不会主动共享或转让您的个人信息至第三方。如确需共享或转让，我们会征求您的明确同意，或确认第三方已获得您的授权同意。
 
-## 6\. Your Rights
+为了广告投放、评估和优化广告效果等目的，我们可能会与第三方合作伙伴（如广告商及其代理）共享某些数据。我们会要求其严格遵守数据隐私保护政策，包括但不限于签署数据保护协议、承诺以及执行相关的数据处理规范，确保数据去标识化后使用，保障您的隐私安全。
 
-During your use of our services, we may provide specific operational settings for you to query, delete, correct, or withdraw your relevant personal information, depending on the product. You can refer to the relevant instructions for these actions. Additionally, we have established channels for complaints and reports, ensuring timely handling of your feedback. If you cannot exercise your rights through the provided channels, you can contact us using the contact information in this Privacy Policy, and we will respond in accordance with legal requirements.
+我们不会与合作伙伴分享可识别您个人身份的信息（如姓名、电邮等），除非征得您的明确授权。
 
-When you decide to stop using our products or services, you can apply for account cancellation. After account cancellation, unless otherwise required by law, we will delete or anonymize your personal information.
+关于信息公开披露，我们不会公开披露所收集的个人信息。如确需公开披露，我们会告知您披露的目的、信息类型及涉及的敏感信息，并征求您的明确同意。
 
-## 7\. Changes
+随着业务发展，我们可能进行并购、资产转让等交易。在此类交易中，我们会遵守法律法规，保障您的个人信息安全，并不低于本隐私政策所要求的标准。
 
-We may periodically revise the terms of this Privacy Policy. When changes occur, we will prompt you with the updated version and its effective date. Please carefully read the revised content, and if you continue to use our services, it indicates your agreement to process your personal information according to the updated Privacy Policy.
+此外，根据相关法律法规及国家标准，在以下情形中，我们可能会共享、转让、公开披露您的个人信息而无需事先征得您的授权同意：
 
-## 8\. Protection of Minors
+* 为维护您或其他个人的生命、财产等重大合法权益而难以取得本人同意；
+* 个人自行向社会公众公开的信息；
+* 从合法公开渠道收集的个人信息，如合法新闻报道、政府信息公开等。
 
-We encourage parents or guardians to guide minors under the age of eighteen in using our services. We recommend that minors encourage their parents or guardians to read this Privacy Policy and seek their consent and guidance before submitting personal information.
+## 6\. 您的权利
+在使用我们的服务期间，您可根据具体产品提供的操作设置，查询、删除、修改或撤回您的相关个人信息。具体操作方式请参阅相关指引。如无法通过上述方式实现权利行使，您可通过本隐私政策中提供的联系方式与我们联系，我们将依法及时响应您的请求。
+
+当您决定停止使用我们的产品或服务时，您可申请注销账户。账户注销后，除法律另有规定外，我们将删除或匿名化处理您的个人信息。
+
+## 7\. 政策更新
+
+我们可能不时对本隐私政策的条款进行修订。当本政策发生变更时，我们会通过适当方式向您展示更新后的版本及生效日期。请您仔细阅读更新内容，若您继续使用我们的服务，即表示您同意按照更新后的隐私政策处理您的个人信息。
+
+## 8\. 未成年人信息保护
+
+我们鼓励家长或监护人指导未满十八岁的未成年人使用我们的服务。我们建议未成年人鼓励其家长或监护人阅读本政策，并在提交个人信息前征得其同意和指导。
